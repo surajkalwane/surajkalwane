@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Kalwane 👋
 
-Computer Engineering student pursuing a polytechnic diploma at **COMES College**. Passionate about building software and solving problems with clean, efficient code.
+Computer Engineering student pursuing a polytechnic diploma at **CSMSS College of Polytechnic**. Passionate about building software and solving problems with clean, efficient code.
 
 ## 🚀 About Me
 - 🎓 Studying Computer Engineering (Diploma) — currently in my 2nd semester
