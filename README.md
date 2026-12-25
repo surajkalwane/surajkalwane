@@ -1,20 +1,53 @@
-# Hi, I'm Suraj Kalwane 👋
+# Hi, I'm Suraj Kalwane
 
-Computer Engineering student pursuing a polytechnic diploma at **CSMSS College of Polytechnic**. Currently building my foundations and learning by doing.
+**Computer Engineering Diploma Student | Aspiring Software Engineer**
 
-## 🚀 About Me
-- 🎓 Studying Computer Engineering (Diploma) — currently in my 2nd semester
-- 💻 Learning the basics of **C**, **C++**, **OOP concepts**, and **DBMS** as part of my coursework
-- 🌱 Still early in my journey — figuring things out step by step
-- 🏆 Participated in **FinSpark'26** hackathon (Bank of Maharashtra) — worked on an Insider Threat Detection Dashboard
-- 🎯 Long-term goal: grow into a Software Engineering role, with interest in **C#** and the Microsoft ecosystem
+I build practical web applications and explore how AI can make everyday tools more useful. I enjoy learning by building projects, improving their user experience, and understanding how the frontend and backend work together.
 
-## 🛠️ Currently Learning
-`C` `C++` `OOP` `DBMS` `HTML/CSS` `Tailwind CSS`
+## About Me
 
-## 📫 Connect with Me
-- 📧 Email: surajkalwane471@gmail.com
-- 💼 LinkedIn: [Suraj Kalwane](https://www.linkedin.com/in/suraj-kalwane-536286422)
+- 🎓 Computer Engineering diploma student at **CSMSS College of Polytechnic**
+- 💻 Building projects with JavaScript, TypeScript, React, Node.js, and Python
+- 🤖 Exploring AI-powered applications and integrations
+- 🧠 Strengthening my foundations in C, C++, OOP, and DBMS
+- 🏆 Participated in **FinSpark'26** (Bank of Maharashtra), working on an Insider Threat Detection Dashboard
+- 🎯 Long-term goal: grow into a software engineering role, with an interest in the Microsoft ecosystem
+
+## Technologies
+
+**Languages:** JavaScript, TypeScript, Python, C, C++
+
+**Frontend:** React, JSX, HTML, CSS, Tailwind CSS
+
+**Backend:** Node.js, Express, Django
+
+**Databases:** MySQL, DBMS fundamentals
+
+**Tools & Platforms:** Git, GitHub, Vercel
+
+**Exploring:** AI integrations, product development, and full-stack architecture
+
+## Featured Projects
+
+### [Waymark — Context-Aware Bookmark & Link Organizer](https://github.com/surajkalwane/waymark.)
+Save links, organize them automatically, and rediscover saved content through smart tags and natural-language search.
+
+- [Live Demo](https://waymark-kohl.vercel.app)
+
+### [CrazyLog — Digital Diary](https://github.com/surajkalwane/Crazylog)
+A digital diary for capturing daily experiences, thoughts, moods, and memorable moments.
+
+- [Live Demo](https://crazylog.vercel.app)
+
+### [MaxSpeak — AI English Speaking Tutor](https://github.com/surajkalwane/MaxSpeak)
+An AI-powered English practice concept focused on voice conversations, structured sessions, roleplay, and grammar coaching.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/suraj-kalwane-536286422)
+- [GitHub](https://github.com/surajkalwane)
+- Email: surajkalwane471@gmail.com
 
 ---
-⭐️ Still learning, still improving — one step at a time.
+
+*Learning through building, one project at a time.*
