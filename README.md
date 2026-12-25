@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Kalwane
 
-**Computer Engineering Diploma Student | Aspiring Software Engineer**
+**Computer Engineering Diploma Student | Full-Stack Web Developer**
 
 I build practical web applications and explore how AI can make everyday tools more useful. I enjoy learning by building projects, improving their user experience, and understanding how the frontend and backend work together.
 
@@ -23,7 +23,7 @@ I build practical web applications and explore how AI can make everyday tools mo
 
 **Databases:** MySQL, DBMS fundamentals
 
-**Tools & Platforms:** Git, GitHub, Vercel
+**Tools & Platforms:** Git, GitHub, Google AI Studio, Google Cloud Run
 
 **Exploring:** AI integrations, product development, and full-stack architecture
 
