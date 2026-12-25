@@ -42,6 +42,9 @@ A digital diary for capturing daily experiences, thoughts, moods, and memorable 
 ### [MaxSpeak — AI English Speaking Tutor](https://github.com/surajkalwane/MaxSpeak)
 An AI-powered English practice concept focused on voice conversations, structured sessions, roleplay, and grammar coaching.
 
+### [Cadence — Habit Tracker](https://github.com/surajkalwane/Cadence)
+An offline-first habit tracker for creating daily routines, recording completions, and reviewing streaks and progress.
+
 ## Connect
 
 - [Portfolio Website](https://surajkalwane.github.io/)
