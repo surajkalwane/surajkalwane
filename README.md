@@ -29,21 +29,25 @@ I build practical web applications and explore how AI can make everyday tools mo
 
 ## Featured Projects
 
-### [Waymark — Context-Aware Bookmark & Link Organizer](https://github.com/surajkalwane/waymark.)
+### [Waymark — Context-Aware Bookmark & Link Organizer](https://github.com/surajkalwane/Waymark)
 Save links, organize them automatically, and rediscover saved content through smart tags and natural-language search.
 
-- [Live Demo](https://waymark-kohl.vercel.app)
+- [Live Demo](https://waymark-397976268470.asia-southeast1.run.app)
 
 ### [CrazyLog — Digital Diary](https://github.com/surajkalwane/Crazylog)
 A digital diary for capturing daily experiences, thoughts, moods, and memorable moments.
 
-- [Live Demo](https://crazylog.vercel.app)
+- [Live Demo](https://crazylog.ai.studio)
 
 ### [MaxSpeak — AI English Speaking Tutor](https://github.com/surajkalwane/MaxSpeak)
 An AI-powered English practice concept focused on voice conversations, structured sessions, roleplay, and grammar coaching.
 
+- [Live Demo](https://maxspeak.ai.studio)
+
 ### [Cadence — Habit Tracker](https://github.com/surajkalwane/Cadence)
 An offline-first habit tracker for creating daily routines, recording completions, and reviewing streaks and progress.
+
+- [Live Demo](https://cadence-habit-tracker-7584.ai.studio)
 
 ## Connect
 
