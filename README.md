@@ -10,7 +10,6 @@ I build practical web applications and explore how AI can make everyday tools mo
 - 💻 Building projects with JavaScript, TypeScript, React, Node.js, and Python
 - 🤖 Exploring AI-powered applications and integrations
 - 🧠 Strengthening my foundations in C, C++, OOP, and DBMS
-- 🏆 Participated in **FinSpark'26** (Bank of Maharashtra), working on an Insider Threat Detection Dashboard
 - 🎯 Long-term goal: grow into a software engineering role, with an interest in the Microsoft ecosystem
 
 ## Technologies
