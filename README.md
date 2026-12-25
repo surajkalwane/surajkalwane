@@ -22,7 +22,7 @@ I build practical web applications and explore how AI can make everyday tools mo
 
 **Databases:** MySQL, DBMS fundamentals
 
-**Tools & Platforms:** Git, GitHub, Google AI Studio, Google Cloud Run
+**Tools & Platforms:** Git, GitHub, Google Cloud Run
 
 **Exploring:** AI integrations, product development, and full-stack architecture
 
