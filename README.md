@@ -10,7 +10,7 @@ I build practical web applications and explore how AI can make everyday tools mo
 - 💻 Building projects with JavaScript, TypeScript, React, Node.js, and Python
 - 🤖 Exploring AI-powered applications and integrations
 - 🧠 Strengthening my foundations in C, C++, OOP, and DBMS
-- 🎯 Long-term goal: grow into a software engineering role, with an interest in the Microsoft ecosystem
+- 🎯 Long-term goal: build a software engineering career at a leading technology company.
 
 ## Technologies
 
