@@ -39,7 +39,7 @@ A digital diary for capturing daily experiences, thoughts, moods, and memorable 
 - [Live Demo](https://crazylog.ai.studio)
 
 ### [MaxSpeak — AI English Speaking Tutor](https://github.com/surajkalwane/MaxSpeak)
-An AI-powered English practice concept focused on voice conversations, structured sessions, roleplay, and grammar coaching.
+An AI-powered English practice application focused on voice conversations, structured sessions, roleplay, and grammar coaching.
 
 - [Live Demo](https://maxspeak.ai.studio)
 
